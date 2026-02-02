@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Warm Crochet Hat · Jett Crochets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="images/logo.png" alt="Jett Crochets logo">
+        <h1>Jett Crochets</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Shop</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<div class="product-page">
+    <img src="images/hat.jpg" alt="Warm crochet hat">
+    <div class="details">
+        <h2>Warm Crochet Hat</h2>
+        <p class="price">$18.00</p>
+        <p>This soft, hand‑stitched crochet hat is perfect for chilly days. Lightweight, warm, and made with breathable yarn, it adds a cozy handmade touch to any outfit.</p>
+        <ul>
+            <li>Soft, skin‑friendly yarn</li>
+            <li>Stretchy and comfortable fit</li>
+            <li>Perfect for fall and winter</li>
+        </ul>
+        <button class="button">Add to Cart</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Jett Crochets</p>
+</footer>
+
+</body>
+</html>

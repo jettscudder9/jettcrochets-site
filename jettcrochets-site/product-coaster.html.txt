@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Handmade Coaster Set · Jett Crochets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="images/logo.png" alt="Jett Crochets logo">
+        <h1>Jett Crochets</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Shop</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<div class="product-page">
+    <img src="images/coaster.jpg" alt="Crochet coaster set">
+    <div class="details">
+        <h2>Handmade Coaster Set</h2>
+        <p class="price">$12.00</p>
+        <p>These soft, durable crochet coasters bring warmth and charm to any home. Perfect for mugs, candles, or décor, each coaster is stitched with care for long‑lasting use.</p>
+        <ul>
+            <li>Absorbent and gentle on surfaces</li>
+            <li>Cozy handmade texture</li>
+            <li>Great for gifts or home décor</li>
+        </ul>
+        <button class="button">Add to Cart</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Jett Crochets</p>
+</footer>
+
+</body>
+</html>

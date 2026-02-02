@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Cart · Jett Crochets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="logo.png" alt="Jett Crochets logo">
+        <h1>Jett Crochets</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Shop</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<h2 class="page-title">Your Cart</h2>
+
+<div class="cart">
+    <div class="cart-item">
+        <p>Cozy Crochet Plushie</p>
+        <p>$25.00</p>
+    </div>
+    <div class="cart-item">
+        <p>Warm Crochet Hat</p>
+        <p>$18.00</p>
+    </div>
+
+    <div class="cart-total">
+        <p><strong>Total:</strong> $43.00</p>
+        <button class="button">Checkout</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Jett Crochets</p>
+</footer>
+
+</body>
+</html>

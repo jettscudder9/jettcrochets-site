@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cozy Crochet Plushie · Jett Crochets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="logo.png" alt="Jett Crochets logo">
+        <h1>Jett Crochets</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Shop</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<div class="product-page">
+    <img src="plushie.jpg" alt="Cozy crochet plushie">
+    <div class="details">
+        <h2>Cozy Crochet Plushie</h2>
+        <p class="price">$25.00</p>
+        <p>Soft, squishy, and full of charm, this handmade plushie is stitched with premium yarn for a gentle, comforting feel. Each one is crafted with care, giving it its own unique personality.</p>
+        <ul>
+            <li>Ultra-soft yarn for a cuddly texture</li>
+            <li>Perfect for gifting or keeping</li>
+            <li>Handmade with love and attention to detail</li>
+        </ul>
+        <button class="button">Add to Cart</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Jett Crochets</p>
+</footer>
+
+</body>
+</html>

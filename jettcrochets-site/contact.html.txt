@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact · Jett Crochets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="logo.png" alt="Jett Crochets logo">
+        <h1>Jett Crochets</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Shop</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<h2 class="page-title">Contact & Custom Orders</h2>
+
+<form class="contact-form">
+    <label for="name">Name</label>
+    <input id="name" type="text" required>
+
+    <label for="email">Email</label>
+    <input id="email" type="email" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" rows="5" placeholder="Tell me what you’re dreaming up…" required></textarea>
+
+    <button class="button" type="submit">Send</button>
+</form>
+
+<footer>
+    <p>© 2026 Jett Crochets</p>
+</footer>
+
+</body>
+</html>

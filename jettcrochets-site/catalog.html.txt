@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop · Jett Crochets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="logo.png" alt="Jett Crochets logo">
+        <h1>Jett Crochets</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Shop</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<h2 class="page-title">Shop All Items</h2>
+
+<div class="grid">
+    <div class="product-card">
+        <img src="plushie.jpg" alt="Cozy crochet plushie">
+        <h3>Cozy Crochet Plushie</h3>
+        <p>$25.00</p>
+        <a class="button" href="product-plushie.html">View</a>
+    </div>
+
+    <div class="product-card">
+        <img src="hat.jpg" alt="Warm crochet hat">
+        <h3>Warm Crochet Hat</h3>
+        <p>$18.00</p>
+        <a class="button" href="product-hat.html">View</a>
+    </div>
+
+    <div class="product-card">
+        <img src="coaster.jpg" alt="Crochet coaster set">
+        <h3>Handmade Coaster Set</h3>
+        <p>$12.00</p>
+        <a class="button" href="product-coaster.html">View</a>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Jett Crochets</p>
+</footer>
+
+</body>
+</html>
